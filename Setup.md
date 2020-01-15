@@ -1,0 +1,1 @@
+https://github.com/Starystars67/BeamNG-MP-Server/wiki/Installation
