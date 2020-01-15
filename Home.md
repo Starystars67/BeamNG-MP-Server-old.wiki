@@ -5,7 +5,7 @@ The files required to host a BeamNG-MP server
 * [Setup](https://github.com/Starystars67/BeamNG-MP-Server/wiki/Setup)
 * [Installation](https://github.com/Starystars67/BeamNG-MP-Server/wiki/Installation)
 * [Launching The Server](https://github.com/Starystars67/BeamNG-MP-Server/wiki/Launching-The-Server)
-* Joining The Server
+* [Joining The Server](https://github.com/Starystars67/BeamNG-MP-Server/wiki/Joining-The-Server)
 
 # Setup
 ### Port Forwarding
