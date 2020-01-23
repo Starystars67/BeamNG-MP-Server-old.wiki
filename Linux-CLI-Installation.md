@@ -1,0 +1,18 @@
+# How To Install NodeJS Server On Linux Server (Using Command Line / Terminal)
+## Check Internet Speed
+curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python -
+
+## Install NodeJS
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+sudo apt install nodejs
+
+## Download the Server Code
+git clone https://github.com/Starystars67/BeamNG-MP-Server.git
+Then Move to it
+cd BeamNG-MP-Server/
+
+## Install Dependencies
+npm i
+
+## Start Server
+node index
