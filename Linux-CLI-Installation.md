@@ -37,5 +37,8 @@ Then Move to it
 `cd ..`
 `cd BeamNG-MP-Server/`
 
+## Install Dependancies for C language
+`sudo apt install build-essential`
+
 ## Start Server
 `cargo run`
