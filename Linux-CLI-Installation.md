@@ -1,6 +1,6 @@
 # How To Install NodeJS Server On Linux Server (Using Command Line / Terminal)
 ## Check Internet Speed
-curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python -
+curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python3 -
 
 ## Install NodeJS
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
