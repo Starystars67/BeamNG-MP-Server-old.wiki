@@ -8,7 +8,7 @@
 `sudo apt install nodejs`
 
 ## Download the Server Code
-`git clone https://github.com/Starystars67/BeamNG-MP-Server.git`
+`git clone https://github.com/Starystars67/BeamNG-MP-Server-old.git`
 
 Then Move to it
 
